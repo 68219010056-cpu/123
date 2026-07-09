@@ -1,37 +1,90 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-  <meta charset="UTF-8">
-  <title>ข้อมูลนักศึกษา</title>
-  <style>
-    body {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      height: 100vh;
-      margin: 0;
-      font-family: Arial, sans-serif;
-    }
-    img {
-      width: 300px;
-      height: 300px;
-      object-fit: cover;
-    }
-    .info {
-      text-align: center;
-      margin-top: 10px;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าแนะนำตัวของฉัน (a1)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background: #ffe5d9;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ff9f1c;
+        }
+        .content-section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .cat-section {
+            text-align: center;
+            background: #fff3e0;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px dashed #ff9f1c;
+        }
+        .cat-img {
+            max-width: 300px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .lyrics {
+            white-space: pre-line;
+            line-height: 1.6;
+            font-style: italic;
+            background: #f1f1f1;
+            padding: 15px;
+            border-radius: 5px;
+        }
+    </style>
 </head>
 <body>
 
-  <img src="68219010056.jpg" alt="รูปนักศึกษา">
+    <header>
+        
+        <img src="https://rms.tatc.ac.th/files/importpicstd/01/68219010056.jpg" alt="รูปภาพแนะนำตัวของฉัน" class="profile-img">
+        <h1>ยินดีต้อนรับสู่หน้าเว็บของฉัน ✨</h1>
+        <p>สวัสดีครับ ชื่อ [นายพนธกร ภูบาลี สท.2/3 68219010056] ยินดีที่ได้รู้จักทุกคนครับ!</p>
+    </header>
+
   
-  <div class="info">
-    <div>พนธกร ภูบาลี</div>
-    <div>68219010056</div>
-  </div>
+    <section class="content-section cat-section">
+        <h2>น้องแมวส้มประจำวันนี้ 🍊</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMNFqcz6P6p47gHJMxHFZtxkw3mCjfA5G5mlET0mpZkw&s=10" alt="แมวสีส้ม" class="cat-img">
+        <p>เจ้าเหมียวส้มสุดน่ารักคอยเป็นกำลังใจให้กับการเขียนโค้ดครับ</p>
+    </section>
+
+    
+    <section class="content-section">
+        <h2>🎵 เนื้อเพลงโปรดของฉัน</h2>
+        <div class="lyrics">
+          บ้านพัก-2k
+   You don't even know, you got me feeling like a useless
+Girl, now I'm the man มีบางเวลาที่มองว่าดูเด็ก
+Take another hit, I'm with that shit up on to stage
+เพลงนี้คงไม่เกิดถ้าเกิดไม่ได้เจอเธอที่ภูเก็ต
+
+            "เพราะชีวิตมันกว้างขวาง โค้ดของเราเลยไม่เหมือนกัน"
+        </div>
+    </section>
 
 </body>
 </html>
